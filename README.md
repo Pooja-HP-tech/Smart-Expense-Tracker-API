@@ -31,7 +31,7 @@ http://127.0.0.1:5000
 ## Run Tests
 
 ```bash
-pytest tests/
+python -m pytest tests/
 ```
 
 ## API Endpoints
